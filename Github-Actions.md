@@ -1,0 +1,1 @@
+* https://lab.github.com/?installation_id=5228820&setup_action=install
